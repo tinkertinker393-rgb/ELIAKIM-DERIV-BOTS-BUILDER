@@ -1,0 +1,6 @@
+{
+  "name": "BotGen for Deriv",
+  "description": "AI-powered binary bot generator for the Deriv platform. Turn strategy prompts into downloadable XML bots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
